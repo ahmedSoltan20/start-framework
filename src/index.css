@@ -1,0 +1,73 @@
+.vh-80 {
+  min-height: 80vh;
+}
+.line {
+  width: 90px;
+  height: 3px;
+  background-color: white;
+}
+/* Navbar */
+.bg-nav {
+  background-color: rgb(44, 62, 80);
+}
+.color {
+  color: rgb(44, 62, 80);
+}
+.nav-item .nav-link {
+  font-size: 1.1rem;
+}
+.nav-link.active {
+  background-color: rgb(26, 188, 156);
+  border-radius: 10px;
+}
+
+
+/* Home */
+.home {
+  background-color: rgb(26, 188, 156);
+}
+.avatar{
+  width: 80%;
+}
+/* About */
+.about {
+  background-color: rgb(26, 188, 156);
+}
+.content-about{
+    width: 70%;
+}
+/* protfolio */
+.layar{
+    background-color: rgba(26, 188, 156, 0.877);
+    font-size: 6rem;
+    opacity: 0;
+    transition: all .5s;
+}
+.layar:hover{
+    opacity: 1;
+}
+.modal{
+    background-color: oklch(60.721% 0.13975 278.589 / 0.322);
+    
+}
+
+/* contact */
+input{
+    box-shadow: none !important;
+}
+button{
+    background-color:rgba(26, 188, 156, 0.877) ;
+}
+
+/* Footer */
+
+.footer-1 ul li i {
+  border: solid 1px white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+}
+.footer-2 {
+  background-color: rgb(26, 37, 47);
+}
